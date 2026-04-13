@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Comprar Ingressos</title>
+  <link rel="stylesheet" href="fm.css">
+</head>
+<body>
+
+  <h1>Comprar Ingressos 🎟️</h1>
+
+  <div class="container">
+    <form>
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu email" required>
+
+      <select id="tipoIngresso" required>
+        <option value="">Tipo de ingresso</option>
+        <option value="100">Camarote - R$100</option>
+        <option value="80">VIP - R$80</option>
+        <option value="50">Pista - R$50</option>
+      </select>
+      
+      <input type="number" id="quantidade" placeholder="Quantidade" min="1" required>
+      
+      <p id="precoTotal">Total: R$ 0</p>
+
+    
+      <button type="submit">Finalizar Compra</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
